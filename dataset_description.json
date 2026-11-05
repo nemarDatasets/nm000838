@@ -1,0 +1,28 @@
+{
+  "Name": "fNIRS during tai chi meditation (Guan 2021)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Guan, Shuo"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/y7c53h45jw",
+    "https://data.mendeley.com/datasets/y7c53h45jw"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "92eb964162",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17632/y7c53h45jw",
+      "URL": "https://data.mendeley.com/datasets/y7c53h45jw"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}

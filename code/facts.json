@@ -1,0 +1,57 @@
+{
+  "facts": {
+    "device": {
+      "value": "Artinis (OxySoft) - Brite 24 per candidate paper; NOT Hitachi, NOT NIRS-KIT",
+      "confidence": "software-convention",
+      "source": "https://github.com/huppertt/nirs-toolbox/blob/master/external/oxysoft2matlab_v1.81/oxysoft2matlab.m lines 1131-1213 (target \"nirs-spm\")",
+      "quote": "nirs_data.oxyData = oxyvals(:, idx); nirs_data.dxyData = ...; nch; fs; wavelength; distance; DPF; DPF_correction; label; optodeposition; optodelabel ... save([savename '_converted_data.mat'], 'nirs_data', saveopt);",
+      "note": "Each file sub<XX>_A-C_converted_data.mat holds struct nirs_data with exactly these 11 fields in this order; labels Rx<r>-Tx<t> (Tx1-10, Rx1-8) = Artinis naming. Candidate paper Qi et al. 2023 Front Hum Neurosci PMC10634523 (\"Brite 24, Artinis ... 10 transmitting probes ... 8 receiving probes ... 3 cm\"); link only possible (paper n=24 participants, 2-4 min segments; release 32 files x 240 s)."
+    },
+    "wavelengths": {
+      "value": [
+        757.5,
+        852
+      ],
+      "confidence": "stated",
+      "source": "a release file (.mat) nirs_data.wavelength (identical in all 32 files)",
+      "quote": "wavelength [757.5 852]",
+      "note": "oxysoft2matlab writes the median of the actual per-transmitter wavelengths; nominal Brite ~760/850"
+    },
+    "hb_unit": {
+      "value": "uM",
+      "confidence": "software-convention",
+      "source": "Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysoft",
+      "quote": "Exported from Artinis Oxysoft ... tHb: total haemoglobin concentration change (\\mu M).  |  OxySoft stores the data as optical densities. These are automatically converted to concentration changes of O2Hb and HHb",
+      "note": "as found: uM (relative change) with an arbitrary per-channel constant offset. derived-from-data: 32 files, per-file median HbO -122.8..-161.5, per-channel std 0.34-5.5 (median) - fluctuation size fits uM (would be absurd in mM or M); offset is not physiological (OD apparently not referenced to a baseline; oxysoft2matlab transformoxy3od is p-code, so the origin cannot be read). 26 all-zero and 29 flat channels across files. Recommend: keep values, unit uM, state offset; subtract per-channel mean only in derivatives."
+    },
+    "sampling_frequency": {
+      "value": 10,
+      "confidence": "stated",
+      "source": "nirs_data.fs",
+      "quote": "fs 10"
+    },
+    "path_length": {
+      "value": {
+        "sd_distance_mm": 30,
+        "dpf": 6
+      },
+      "confidence": "stated",
+      "source": "nirs_data.distance / nirs_data.DPF",
+      "quote": "distance 3 (x24, unit as stored = cm per oxysoft2matlab/paper \"3 cm\"); DPF [6 6 6 6]; DPF_correction none"
+    },
+    "layout": {
+      "value": "24 channels, label Rx<r>-Tx<t> per channel (10 Tx, 8 Rx)",
+      "confidence": "stated",
+      "source": "nirs_data.label",
+      "quote": "'Rx1-Tx1', 'Rx1-Tx2', 'Rx2-Tx1', 'Rx1-Tx3', ..."
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}
