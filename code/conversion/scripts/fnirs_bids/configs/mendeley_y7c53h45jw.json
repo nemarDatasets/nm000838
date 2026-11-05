@@ -1,0 +1,26 @@
+{
+ "reader": "nirskit_mat",
+ "include_regex": "(?i)\\.mat$",
+ "subjects_expected": 32,
+ "subjects_evidence": "32 files sub<code>_A-C_converted_data.mat, one letter code each (A..Z, AA..AE, AG)",
+ "authors": [
+  "Guan, Shuo"
+ ],
+ "sidecar_extra": {
+  "SourceWavelengths_nm": [
+   757.5,
+   852
+  ],
+  "SourceDetectorDistance_as_stored": 3,
+  "DPF": 6,
+  "DPFCorrection": "none"
+ },
+ "events_note": "The MATLAB structs contain no stimulus or state markers (no vector_onset); which state (rest or tai chi meditation) each file covers is not stated in the release.",
+ "known_gaps": [
+  "The same recordings are also published as Mendeley Data kgrgzn32g9 (doi:10.17632/kgrgzn32g9); not deposited separately.",
+  "The meaning of 'A-C' in the source file names is not documented."
+ ],
+ "known_issues": [
+  "The release does not state the unit of the HbO/HbR values (NIRS-KIT structs oxyData/dxyData without a unit field; the repository description says only 'collected using FNIRS'): channels.tsv gives units n/a and the values are stored as released. They are not centred on zero (median about -154 for HbO and -79 for HbR, sample-to-sample changes about 0.08), so readers that assume mol/L (MNE-Python) flag them as implausible; what the offset represents is not stated"
+ ]
+}

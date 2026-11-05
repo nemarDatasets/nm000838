@@ -1,0 +1,8 @@
+VERIFY: RESOLVED
+Verifier: lane 7 code A, 2026-11-05T07:08Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree R6/work/mendeley_y7c53h45jw/bids; readers_vendor.read_nirskit_mat uses the struct label 'Rx<d>-Tx<s>' per channel.
+P1-1 RESOLVED sub-p001 channels.tsv pairs S1_D1, S2_D1, S1_D2, S3_D1, ... S9_D8 (source = Tx, detector = Rx); nirs.json NIRSSourceOptodeCount 10, NIRSDetectorOptodeCount 8; README conversion line "Source/detector indices are the transmitter/receiver of each channel label stored in the source struct" and reader note "(Rx<d>-Tx<s>: 10 sources, 8 detectors)". The struct wavelength [757.5, 852] is now written to probe/wavelengths (reader note), which may also clear the 0-wavelength load failure (load check pending).
+
+--- previous ---
+VERIFY: UNRESOLVED
+P1-1 UNRESOLVED bids/sub-p001/nirs/sub-p001_task-unknown_channels.tsv still lists S1_D1, S2_D2, ... (source S<k>, detector D<k>), and bids/README still says "source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities" / reader note "source/detector indices are channel numbers". The source label array Rx<d>-Tx<s> (10 Tx / 8 Rx) is still discarded. Fix (converter, NEEDS_CODE of the review): in readers_vendor.py read_nirskit_mat, when nirs_data.label has one `Rx(\d+)-Tx(\d+)` entry per channel, set sourceIndex=Tx, detectorIndex=Rx, ns/nd from the max indices; keep the fallback otherwise. Config alone cannot fix it (config already carries sidecar_extra/known_gaps for P2/P3).
+Gate: last STATE gated_ok (03:52:45Z GATE_OK). Subject labels sub-p001..sub-p032 (p###, source letter codes relabelled) - OK.

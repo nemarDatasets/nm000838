@@ -1,0 +1,87 @@
+{
+ "id": "mendeley_y7c53h45jw",
+ "qc_version": "qc-1",
+ "n_recordings": 32,
+ "n_read": 32,
+ "channels_per_recording": {
+  "48": 32
+ },
+ "n_subjects": 32,
+ "recordings_per_subject": {
+  "1": 32
+ },
+ "channels_per_subject_max": {
+  "48": 32
+ },
+ "sources_used": {
+  "10": 32
+ },
+ "detectors_used": {
+  "8": 32
+ },
+ "sd_pairs": {
+  "24": 32
+ },
+ "wavelengths": {
+  "757.5,852": 32
+ },
+ "channel_types_total": {
+  "hbo": 768,
+  "hbr": 768
+ },
+ "channel_type_sets": {
+  "hbo:24,hbr:24": 32
+ },
+ "short_pairs": {
+  "0": 32
+ },
+ "short_how": {
+  "3D distance < 15 mm": 32
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.snirf",
+   "subject": "p001",
+   "why": [
+    "pct_channels_flat_gt50=20.83%",
+    "pct_channels_saturated_gt5=20.83%"
+   ]
+  },
+  {
+   "file": "sub-p003/nirs/sub-p003_task-unknown_nirs.snirf",
+   "subject": "p003",
+   "why": [
+    "pct_channels_flat_gt50=37.5%",
+    "pct_channels_saturated_gt5=37.5%"
+   ]
+  },
+  {
+   "file": "sub-p026/nirs/sub-p026_task-unknown_nirs.snirf",
+   "subject": "p026",
+   "why": [
+    "pct_channels_flat_gt50=25.0%",
+    "pct_channels_saturated_gt5=29.17%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 3,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 1536,
+  "pct_channels_flat_gt50": 9.115,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 9.245,
+  "sci_median_of_recordings": null,
+  "cardiac_frac_median_of_recordings": 0.0452647,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

@@ -69,3 +69,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - The same recordings are also published as Mendeley Data kgrgzn32g9 (doi:10.17632/kgrgzn32g9); not deposited separately..
 - The meaning of 'A-C' in the source file names is not documented..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/mendeley_y7c53h45jw/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.

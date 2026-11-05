@@ -1,0 +1,1723 @@
+{
+  "id": "mendeley_y7c53h45jw",
+  "cid": "mendeley:y7c53h45jw",
+  "format": "table",
+  "formats_seen": {
+    "table": 32,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 32,
+  "recordings": [
+    {
+      "bids": "sub-p001/nirs/sub-p001_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p002/nirs/sub-p002_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p003/nirs/sub-p003_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p004/nirs/sub-p004_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p005/nirs/sub-p005_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p006/nirs/sub-p006_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p007/nirs/sub-p007_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p008/nirs/sub-p008_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p009/nirs/sub-p009_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p010/nirs/sub-p010_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p011/nirs/sub-p011_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p012/nirs/sub-p012_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p013/nirs/sub-p013_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p014/nirs/sub-p014_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p015/nirs/sub-p015_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p016/nirs/sub-p016_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p017/nirs/sub-p017_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p018/nirs/sub-p018_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p019/nirs/sub-p019_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p020/nirs/sub-p020_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p021/nirs/sub-p021_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p022/nirs/sub-p022_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p023/nirs/sub-p023_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p024/nirs/sub-p024_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p025/nirs/sub-p025_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p026/nirs/sub-p026_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p027/nirs/sub-p027_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p028/nirs/sub-p028_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p029/nirs/sub-p029_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p030/nirs/sub-p030_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p031/nirs/sub-p031_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    },
+    {
+      "bids": "sub-p032/nirs/sub-p032_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 2400,
+      "n_times_out": 2400,
+      "n_ch_src": 48,
+      "n_ch_out": 48,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2400,
+      "mne_n_ch": 48,
+      "notes": [
+        "source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors)",
+        "probe wavelengths [757.5, 852.0] nm from the struct field wavelength",
+        "NIRS-KIT-style MATLAB struct (v5); fs from variable fs",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 240.0,
+      "pos_dim": 0,
+      "n_channels": 48,
+      "types": {
+        "NIRSCWHBO": 24,
+        "NIRSCWHBR": 24
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "auto:folder": 32
+  },
+  "subjects": 32,
+  "subjects_census": "unknown",
+  "subjects_expected": 32,
+  "events_beyond_recording_ok": [],
+  "hours": 2.133,
+  "n_ok": 32,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 9.5,
+  "facts": {
+    "device": {
+      "value": "Artinis (OxySoft) - Brite 24 per candidate paper; NOT Hitachi, NOT NIRS-KIT",
+      "confidence": "software-convention"
+    },
+    "wavelengths": {
+      "value": [
+        757.5,
+        852
+      ],
+      "confidence": "stated"
+    },
+    "hb_unit": {
+      "value": "uM",
+      "confidence": "software-convention"
+    },
+    "sampling_frequency": {
+      "value": 10,
+      "confidence": "stated"
+    },
+    "path_length": {
+      "value": {
+        "sd_distance_mm": 30,
+        "dpf": 6
+      },
+      "confidence": "stated"
+    },
+    "layout": {
+      "value": "24 channels, label Rx<r>-Tx<t> per channel (10 Tx, 8 Rx)",
+      "confidence": "stated"
+    }
+  }
+}
