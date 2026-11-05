@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Guan, Shuo": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/y7c53h45jw",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000838",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000838",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17632/kgrgzn32g9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "fNIRS during tai chi meditation (Guan 2021)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "33.87 MB (33 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic activity in long-term tai chi practitioners during resting and tai chi meditation states. The release comprises 32 participants (about 2.1 hours in total), with oxy- and deoxyhemoglobin concentration changes from 24 channels recorded at 10 Hz. Data were converted to BIDS-NIRS with SNIRF files from the original Mendeley Data release.",
+  "methods_description": "Recordings were acquired with an Artinis system (likely Brite 24) at 10 Hz and wavelengths of 757.5 and 852 nm, using 10 transmitters and 8 receivers with a 3 cm source-detector distance. Hemoglobin concentration changes (HbO/HbR) were exported from OxySoft as MATLAB structs and converted to SNIRF without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "tai chi"
+    },
+    {
+      "term": "meditation"
+    },
+    {
+      "term": "hemodynamics"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "hemoglobin concentration"
+    }
+  ],
+  "source_hash": "b681e307c3c0cb0672ba4352b4ec61d6e437b649d7a278c8bd8616f007e0bbbf"
+}
