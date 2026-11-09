@@ -1,0 +1,6 @@
+Repository record: tai chi meditation data_Qi
+DOI: https://doi.org/10.17632/y7c53h45jw
+Journal / year: n/a 2021
+File: 10.17632_y7c53h45jw.txt: plain text of the copy at https://api.datacite.org/dois/10.17632%2Fy7c53h45jw (n/a); spans flagged by the privacy screen replaced by "[screened]".
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000838.meta.json (licence_of_this_copy); text record text/nm000838.txt; retrieved 2026-11-08T15:26:15Z.
+Please cite the repository record; the licence terms above apply to these files.

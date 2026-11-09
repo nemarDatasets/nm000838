@@ -1,3 +1,7 @@
+1.0.2
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 4ede7bee0e53; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.17632_y7c53h45jw.txt, LICENSE.txt (CC-BY).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (2 files, 1,323,281 bytes; 30 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 92eb964162, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
