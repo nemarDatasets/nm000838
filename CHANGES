@@ -1,3 +1,7 @@
+1.0.4
+  - Name changed to "fNIRS during rest and tai chi meditation in long-term tai chi practitioners (Guan 2021)" (was "fNIRS during tai chi meditation (Guan 2021)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.3
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
