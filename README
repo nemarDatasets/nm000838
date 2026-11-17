@@ -33,7 +33,6 @@ Data on hemodynamic parameters of resting and tai chi meditation states in long-
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 32 of 32 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: NIRS-KIT-style MATLAB struct (v5); fs from variable fs; hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged; probe wavelengths [757.5, 852.0] nm from the struct field wavelength; source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors).
 
 ## Data provenance
