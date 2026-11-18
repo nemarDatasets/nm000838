@@ -24,5 +24,6 @@
       "URL": "https://data.mendeley.com/datasets/y7c53h45jw"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Version": "1.0.7"
 }
