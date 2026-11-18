@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during rest and tai chi meditation in long-term tai chi practitioners (Guan 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic responses (oxygenated and deoxygenated hemoglobin) from long-term tai chi practitioners during resting and tai chi meditation states. The BIDS-NIRS copy contains 32 subjects with 24-channel recordings (10 sources, 8 detectors) at 10 Hz, totaling about 2.1 hours of data.",
-  "methods_description": "Continuous-wave fNIRS recorded with an Artinis system (probable Brite 24) at 10 Hz using wavelengths of 757.5 and 852 nm, with 3 cm source-detector distance and a DPF of 6. Hemoglobin concentration changes (HbO/HbR) were stored in the source MATLAB structs and converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic activity during resting and tai chi meditation states in long-term tai chi practitioners. The dataset contains 32 recordings (about 2.1 hours in total) of oxygenated and deoxygenated hemoglobin concentration changes, converted to BIDS-NIRS in SNIRF format from the original Mendeley Data release.",
+  "methods_description": "Recordings were acquired at 10 Hz with an Artinis system (likely Brite 24; 10 transmitters, 8 receivers, 24 channels, 30 mm source-detector distance) at wavelengths of 757.5 and 852 nm. Hemoglobin concentration data (HbO/HbR) were stored as processed channels. No filtering, resampling or rescaling was applied during BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,15 +20,13 @@
       "term": "meditation"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemodynamics"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "Meditation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -72,5 +70,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "00223280d681441c70ee5c08375dea9ec5041a2fdb5f3043c90c432cec54bfdf"
+  "source_hash": "90c23608b533323550d22b113e70214272bc79c21054c0eef9d5f94d37e76dfc"
 }
