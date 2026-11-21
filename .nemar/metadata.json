@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during rest and tai chi meditation in long-term tai chi practitioners (Guan 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic activity during resting and tai chi meditation states in long-term tai chi practitioners. The dataset contains 32 recordings (about 2.1 hours in total) of oxygenated and deoxygenated hemoglobin concentration changes, converted to BIDS-NIRS in SNIRF format from the original Mendeley Data release.",
-  "methods_description": "Recordings were acquired at 10 Hz with an Artinis system (likely Brite 24; 10 transmitters, 8 receivers, 24 channels, 30 mm source-detector distance) at wavelengths of 757.5 and 852 nm. Hemoglobin concentration data (HbO/HbR) were stored as processed channels. No filtering, resampling or rescaling was applied during BIDS conversion.",
+  "title": "tai chi meditation data_Qi (fNIRS)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic parameters during resting and tai chi meditation states in long-term tai chi practitioners. The BIDS-NIRS copy includes 32 subjects (about 2.1 hours in total) with hemoglobin concentration (HbO/HbR) time series, converted to SNIRF from the original Mendeley Data release.",
+  "methods_description": "Data were recorded with an Artinis (OxySoft) fNIRS system at 10 Hz, using wavelengths of 757.5 and 852 nm. The montage had 24 channels (10 sources, 8 detectors) with a 3 cm source-detector distance. The released data are hemoglobin concentration changes, which were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "resting state"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -68,7 +68,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "90c23608b533323550d22b113e70214272bc79c21054c0eef9d5f94d37e76dfc"
+  "source_hash": "298893ee9677493521679df2995bdc99262fe80582fb91258854e057ac7c1eb3"
 }
