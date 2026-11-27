@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic parameters during resting and tai chi meditation states in long-term tai chi practitioners. The BIDS-NIRS copy includes 32 subjects (about 2.1 hours in total) with hemoglobin concentration (HbO/HbR) time series, converted to SNIRF from the original Mendeley Data release.",
-  "methods_description": "Data were recorded with an Artinis (OxySoft) fNIRS system at 10 Hz, using wavelengths of 757.5 and 852 nm. The montage had 24 channels (10 sources, 8 detectors) with a 3 cm source-detector distance. The released data are hemoglobin concentration changes, which were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic activity (HbO and HbR concentration changes) from 32 long-term tai chi practitioners during resting and tai chi meditation states. Data were acquired with a 24-channel continuous-wave system at 10 Hz and converted to BIDS-NIRS (SNIRF) from the original Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS recorded with an Artinis (OxySoft) system at 10 Hz using wavelengths of 757.5 and 852 nm. The montage had 10 transmitters and 8 receivers (24 channels) with a 3 cm source-detector distance and a DPF of 6. Hemoglobin concentration changes were stored in the source files, and 32 recordings of 240 s each were converted to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,19 @@
       "term": "hemodynamics"
     },
     {
-      "term": "resting state"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "Tai Ji",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D026302"
+    },
+    {
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     }
   ],
   "related_identifiers": [
@@ -71,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "298893ee9677493521679df2995bdc99262fe80582fb91258854e057ac7c1eb3"
+  "source_hash": "e475cffa98096cb927bcf5fa61dfa57b2a3fcc1d8d569f8e636ea69499fcbb23"
 }
