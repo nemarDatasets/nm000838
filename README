@@ -34,7 +34,6 @@ Data on hemodynamic parameters of resting and tai chi meditation states in long-
 - NIRS-KIT-style MATLAB structs were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. Source/detector indices are the transmitter/receiver of each channel label stored in the source struct; no positions are stored (optodes n/a).
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 32 of 32 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: NIRS-KIT-style MATLAB struct (v5); fs from variable fs; hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (Artinis OxySoft export convention: https://rdrr.io/cran/mnirs/man/portamon_oxcap.xlsx.html ; https://artinis.com/blogpost-all/2021/fnirs-analysis-toolbox-oxysof)); values unchanged; probe wavelengths [757.5, 852.0] nm from the struct field wavelength; source/detector of each channel from the struct channel labels (Rx<d>-Tx<s>: 10 sources, 8 detectors).
 
 ## Data provenance
@@ -86,3 +85,7 @@ Acquisition facts that the recording files do not state, with where each value c
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
+## SNIRF container notes
+- HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. No value was changed.
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 32 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
