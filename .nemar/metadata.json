@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic responses (oxygenated and deoxygenated haemoglobin concentration changes) from long-term tai chi practitioners during resting and tai chi meditation states. The BIDS-NIRS copy includes 32 recordings from 32 subjects, with 24 channels sampled at 10 Hz at two wavelengths. The data are a derivative release of haemoglobin concentration values, converted unchanged from the original Mendeley Data deposit.",
-  "methods_description": "Recordings were made with an Artinis (OxySoft) fNIRS system, probably the Brite 24, at 10 Hz and wavelengths of 757.5 and 852 nm. The layout has 10 transmitters and 8 receivers, 24 channels, a 30 mm source-detector distance and DPF 6. Each file lasts about 240 s. Source MATLAB structs were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic responses (oxygenated and deoxygenated haemoglobin concentration changes) during resting and tai chi meditation states in long-term tai chi practitioners. The BIDS-NIRS copy contains 32 recordings (about 2.1 hours in total) acquired with a 24-channel Artinis system at 10 Hz and converted to SNIRF from the public Mendeley Data release.",
+  "methods_description": "Recordings were acquired at 10 Hz with a 24-channel continuous-wave fNIRS system (10 sources, 8 detectors, 30 mm separation) using wavelengths of 757.5 and 852 nm. The released data are HbO and HbR concentration changes, converted unchanged from NIRS-KIT-style MATLAB structs to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,15 +17,13 @@
       "term": "tai chi"
     },
     {
-      "term": "Meditation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+      "term": "meditation"
     },
     {
       "term": "hemodynamics"
     },
     {
-      "term": "oxygenated hemoglobin"
+      "term": "oxygenated haemoglobin"
     },
     {
       "term": "resting state"
@@ -73,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e5f8938c41c15a449910704ee54ba8704056d9d670191ca34c551feee73802b0"
+  "source_hash": "6a9341d0537f08cc521e6d35bd9b0a3e535735dcbea68c82ad123d189d5fd923"
 }
