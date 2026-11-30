@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic responses (oxygenated and deoxygenated haemoglobin concentration changes) during resting and tai chi meditation states in long-term tai chi practitioners. The BIDS-NIRS copy contains 32 recordings (about 2.1 hours in total) acquired with a 24-channel Artinis system at 10 Hz and converted to SNIRF from the public Mendeley Data release.",
-  "methods_description": "Recordings were acquired at 10 Hz with a 24-channel continuous-wave fNIRS system (10 sources, 8 detectors, 30 mm separation) using wavelengths of 757.5 and 852 nm. The released data are HbO and HbR concentration changes, converted unchanged from NIRS-KIT-style MATLAB structs to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic responses (oxygenated and deoxygenated haemoglobin concentration changes) during resting and tai chi meditation states in long-term tai chi practitioners. This copy is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release and contains 32 recordings (about 2.1 hours in total) acquired with a 24-channel Artinis system at 10 Hz.",
+  "methods_description": "Recordings were acquired with a 24-channel continuous-wave fNIRS system (10 transmitters, 8 receivers, 30 mm source-detector distance, wavelengths 757.5 and 852 nm, 10 Hz sampling). The released HbO/HbR concentration changes were converted unchanged from NIRS-KIT-style MATLAB structs to SNIRF 1.1 and BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -57,7 +57,7 @@
     "nirs"
   ],
   "sizes": [
-    "35.13 MB (35 files)"
+    "67.18 MB (67 files)"
   ],
   "formats": [
     ".json",
@@ -71,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6a9341d0537f08cc521e6d35bd9b0a3e535735dcbea68c82ad123d189d5fd923"
+  "source_hash": "28c11b0bd9ad1f87fe6999bea899c034cb19bc8b0ba7e191dc145f3f28842d26"
 }
