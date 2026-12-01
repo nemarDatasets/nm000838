@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "tai chi meditation data_Qi (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic responses (oxygenated and deoxygenated haemoglobin concentration changes) during resting and tai chi meditation states in long-term tai chi practitioners. This copy is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release and contains 32 recordings (about 2.1 hours in total) acquired with a 24-channel Artinis system at 10 Hz.",
-  "methods_description": "Recordings were acquired with a 24-channel continuous-wave fNIRS system (10 transmitters, 8 receivers, 30 mm source-detector distance, wavelengths 757.5 and 852 nm, 10 Hz sampling). The released HbO/HbR concentration changes were converted unchanged from NIRS-KIT-style MATLAB structs to SNIRF 1.1 and BIDS-NIRS.",
+  "title": "tai chi meditation data_Qi",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal hemodynamics in long-term Tai Chi practitioners during resting and Tai Chi standing meditation states. It provides oxygenated and deoxygenated hemoglobin concentration changes from 32 recordings, converted to BIDS-NIRS (SNIRF) with values unchanged from the original Mendeley Data release.",
+  "methods_description": "Recordings were acquired at 10 Hz with an Artinis system (likely Brite 24; 10 transmitters, 8 receivers, 24 channels, 30 mm source-detector distance) at wavelengths of 757.5 and 852 nm. The release holds HbO and HbR concentration changes, about 240 s per file, and the processing that produced them is not described by the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,16 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "tai chi"
+      "term": "Tai Chi"
     },
     {
       "term": "meditation"
     },
     {
+      "term": "prefrontal cortex"
+    },
+    {
       "term": "hemodynamics"
     },
     {
-      "term": "oxygenated haemoglobin"
+      "term": "oxygenated hemoglobin"
     },
     {
       "term": "resting state"
@@ -49,6 +52,11 @@
       "identifier": "10.17632/kgrgzn32g9",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnhum.2023.1294312",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -63,7 +71,6 @@
     ".json",
     ".mat",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -71,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "28c11b0bd9ad1f87fe6999bea899c034cb19bc8b0ba7e191dc145f3f28842d26"
+  "source_hash": "bb4664405830843f9fa5d64ba333411edcdb7968f4ddef3b2bdaca803b1f8998"
 }
