@@ -1,4 +1,4 @@
-# tai chi meditation data_Qi (fNIRS)
+# tai chi meditation data_Qi
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 ## Dataset type: derivative
@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Data on hemodynamic parameters of resting and tai chi meditation states in long-term tai Chi practitioners were collected using
 
+
+## Citation and contact
+
+Guan, Shuo. "tai chi meditation data_Qi". https://data.mendeley.com/datasets/y7c53h45jw. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:y7c53h45jw)
@@ -16,6 +21,17 @@ Data on hemodynamic parameters of resting and tai chi meditation states in long-
 - Authors (from the source dataset description; the repository account list differs): Guan, Shuo
 - Publication year: 2021
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethics statement The studies involving humans were approved by Dalian University of Technology Ethics Committee. The study was approved by the University Ethics Committee. (pmc_html:PMC10634523 (doi:10.3389/fnhum.2023.1294312)).
+
+
+## At a glance
+
+- 32 participant(s); 32 SNIRF recording(s); task(s): unknown; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

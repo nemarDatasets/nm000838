@@ -1,5 +1,5 @@
 {
-  "Name": "tai chi meditation data_Qi (fNIRS)",
+  "Name": "tai chi meditation data_Qi",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -24,12 +24,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17632/y7c53h45jw",
+      "DOI": "10.17632/y7c53h45jw",
       "URL": "https://data.mendeley.com/datasets/y7c53h45jw"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.11",
+  "HowToAcknowledge": "Please cite Guan, Shuo. \"tai chi meditation data_Qi\". https://data.mendeley.com/datasets/y7c53h45jw, and this NEMAR deposit.",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "Ethics statement The studies involving humans were approved by Dalian University of Technology Ethics Committee. The study was approved by the University Ethics Committee. (pmc_html:PMC10634523 (doi:10.3389/fnhum.2023.1294312))"
   ]
