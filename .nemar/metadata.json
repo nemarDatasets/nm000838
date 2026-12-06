@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal hemodynamics in long-term Tai Chi practitioners during resting and Tai Chi standing meditation states. It provides oxygenated and deoxygenated hemoglobin concentration changes from 32 recordings, converted to BIDS-NIRS (SNIRF) with values unchanged from the original Mendeley Data release.",
-  "methods_description": "Recordings were acquired at 10 Hz with an Artinis system (likely Brite 24; 10 transmitters, 8 receivers, 24 channels, 30 mm source-detector distance) at wavelengths of 757.5 and 852 nm. The release holds HbO and HbR concentration changes, about 240 s per file, and the processing that produced them is not described by the source.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal hemodynamics from 32 long-term Tai Chi practitioners during resting and Tai Chi standing meditation states. The release provides oxygenated and deoxygenated haemoglobin concentration changes sampled at 10 Hz across 24 channels. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Recordings were acquired with an Artinis Brite 24 fNIRS system (10 transmitters, 8 receivers, 3 cm source-detector distance, wavelengths 757.5 and 852 nm) at 10 Hz. Each file covers about 240 s. HbO and HbR concentration changes were converted unchanged from NIRS-KIT-style MATLAB structs to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,9 +27,6 @@
     },
     {
       "term": "oxygenated hemoglobin"
-    },
-    {
-      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -78,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bb4664405830843f9fa5d64ba333411edcdb7968f4ddef3b2bdaca803b1f8998"
+  "source_hash": "0cc38f61f81e17d4d1efe9c6330e97162c0b368a7effdeb28de04311bddd8e56"
 }
