@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal hemodynamics from 32 long-term Tai Chi practitioners, collected in resting and Tai Chi meditation states. The release provides oxygenated and deoxygenated haemoglobin concentration changes sampled at 10 Hz across 24 channels, converted to BIDS-NIRS (SNIRF) from the original Mendeley Data deposit. Which state (rest or Tai Chi meditation) each file covers is not documented in the release.",
-  "methods_description": "Data were recorded with an Artinis fNIRS system (24 channels, 10 transmitters and 8 receivers, 30 mm source-detector distance, wavelengths 757.5 and 852 nm, 10 Hz sampling). Hemoglobin concentration changes (HbO/HbR) from NIRS-KIT-style MATLAB structs were converted unchanged to SNIRF 1.1 files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each 240 s recording at 10 Hz contains 24 oxygenated and 24 deoxygenated haemoglobin concentration-change channels. The source describes resting and tai chi meditation states, but the state for each file is not specified.",
+  "methods_description": "fNIRS data were recorded at 10 Hz with wavelengths of 757.5 and 852 nm, using 10 sources and 8 detectors forming 24 source-detector pairs. The device is inferred to be an Artinis system exported with OxySoft. Released HbO/HbR values were converted unchanged to SNIRF/BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,21 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Tai Chi"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "Meditation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+      "term": "tai chi"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "meditation"
     },
     {
-      "term": "hemodynamics"
+      "term": "hemoglobin"
     },
     {
-      "term": "oxygenated hemoglobin"
+      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -53,9 +51,9 @@
       "relation_type": "IsDerivedFrom"
     },
     {
-      "identifier": "10.3389/fnhum.2023.1294312",
+      "identifier": "10.17632/y7c53h45jw.1",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -67,6 +65,7 @@
     "65.92 MB (65 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -76,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7a8dc23b3d21a35d378cd0ca38ac79c358936a2ea0ab420234ae639c9a81f4e4"
+  "source_hash": "886cbc2d3430158298c761dfde40cf83937c2319e2ab3786c9d4fd90da0f143b"
 }
