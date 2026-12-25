@@ -1,5 +1,5 @@
 VERIFY: RESOLVED
-Verifier: lane 7 code A, 2026-11-05T07:08Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree R6/work/mendeley_y7c53h45jw/bids; readers_vendor.read_nirskit_mat uses the struct label 'Rx<d>-Tx<s>' per channel.
+Verifier: lane 7 code A, 2026-11-05T07:08Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree R6/workdir/mendeley_y7c53h45jw/bids; readers_vendor.read_nirskit_mat uses the struct label 'Rx<d>-Tx<s>' per channel.
 P1-1 RESOLVED sub-p001 channels.tsv pairs S1_D1, S2_D1, S1_D2, S3_D1, ... S9_D8 (source = Tx, detector = Rx); nirs.json NIRSSourceOptodeCount 10, NIRSDetectorOptodeCount 8; README conversion line "Source/detector indices are the transmitter/receiver of each channel label stored in the source struct" and reader note "(Rx<d>-Tx<s>: 10 sources, 8 detectors)". The struct wavelength [757.5, 852] is now written to probe/wavelengths (reader note), which may also clear the 0-wavelength load failure (load check pending).
 
 --- previous ---

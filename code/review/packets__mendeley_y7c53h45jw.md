@@ -1,7 +1,7 @@
 # Review packet: mendeley_y7c53h45jw
 
 - cid: mendeley:y7c53h45jw | family: table | census format: generic:mat | device: unknown | licence: CC-BY-4.0 | census hours 2.13 | census participants unknown
-- BIDS tree: /path/to/project/fnirs-bids-20261104/work/mendeley_y7c53h45jw/bids
+- BIDS tree: /path/to/project/fnirs-bids-20261104/workdir/mendeley_y7c53h45jw/bids
 - converter snapshot: /path/to/project/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
 - dataset config: /path/to/project/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids/configs/mendeley_y7c53h45jw.json
 

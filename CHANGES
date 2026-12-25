@@ -1,6 +1,7 @@
 1.0.14	2026-12-25
   - EthicsApprovals removed: the quoted statement came from an article with 24 participants that the source record does not cite. The README now says that the record gives no ethics information.
-  - Descriptions taken from that article removed from the *_nirs.json sidecars; device marked as inferred from the file structure.
+  - Descriptions taken from that article removed; the README marks the device as inferred from the file structure.
+  - Internal provenance block removed from the *_nirs.json sidecars; the README table gives the basis of each value.
   - SourceDatasets now cites version 1 of the release (10.17632/y7c53h45jw.1).
   - README explains why the task label is "unknown" and reports flat channels.
   - README rewritten against the files in this version: current contents only, no statements about files that are no longer here.
@@ -15,7 +16,7 @@
   - README: 'exactly as downloaded' replaced by 'as released by the source, except for the files listed as left out and the edits described in this README' in 2 file(s).
   - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
   - repaired false no-licence boilerplate for open SPDX licence.
-  - updated wording in sourcedata/README.
+  - updated wording in README in sourcedata.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
 1.0.12	2026-12-01
@@ -41,7 +42,7 @@
   - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 
 1.0.8	2026-11-18
-  - sourcedata/LICENCE-source.txt: wording on redistribution corrected; the source licence permits redistribution.
+  - LICENCE-source.txt in sourcedata: wording on redistribution corrected; the source licence permits redistribution.
 
 1.0.7	2026-11-18
   - LICENSE added with the full licence text; Version field added to dataset_description.json.
@@ -62,10 +63,10 @@
 
 1.0.2	2026-11-09
   - Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
-  - sourcedata/paper/10.17632_y7c53h45jw.txt added: plain text of the paper (with its licence note, LICENSE.txt).
+  - paper/10.17632_y7c53h45jw.txt in sourcedata added: plain text of the paper (with its licence note, LICENSE.txt).
 
 1.0.1	2026-11-05
-  - sourcedata/mendeley_y7c53h45jw/ added: the 2 files of the original release as downloaded (30 left out for privacy, listed in EXCLUDED.tsv), with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.
+  - mendeley_y7c53h45jw in sourcedata added: the 2 files of the original release as downloaded (30 left out for privacy, listed in EXCLUDED.tsv), with a checksum manifest (MANIFEST.tsv); README in sourcedata and LICENCE-source.txt in sourcedata describe origin and licence.
   - code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
   - code/qc/ added: QC results (unit and channel-layout checks).
   - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
