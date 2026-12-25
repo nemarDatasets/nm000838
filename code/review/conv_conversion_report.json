@@ -1690,7 +1690,7 @@
   "seconds": 9.5,
   "facts": {
     "device": {
-      "value": "Artinis (OxySoft) - Brite 24 per candidate paper; NOT Hitachi, NOT NIRS-KIT",
+      "value": "Artinis (OxySoft); model not stated by the release",
       "confidence": "software-convention"
     },
     "wavelengths": {

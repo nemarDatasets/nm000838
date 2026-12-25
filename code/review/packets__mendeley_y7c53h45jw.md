@@ -1,9 +1,9 @@
 # Review packet: mendeley_y7c53h45jw
 
 - cid: mendeley:y7c53h45jw | family: table | census format: generic:mat | device: unknown | licence: CC-BY-4.0 | census hours 2.13 | census participants unknown
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_y7c53h45jw/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids/configs/mendeley_y7c53h45jw.json
+- BIDS tree: /path/to/project/fnirs-bids-20261104/work/mendeley_y7c53h45jw/bids
+- converter snapshot: /path/to/project/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
+- dataset config: /path/to/project/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids/configs/mendeley_y7c53h45jw.json
 
 ## Gate report
 ```json

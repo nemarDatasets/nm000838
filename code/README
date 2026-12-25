@@ -2,10 +2,13 @@
 
 - conversion/scripts/: the fnirs_bids converter exactly as it was at commit 92eb964162 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/mendeley_y7c53h45jw.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/mendeley_y7c53h45jw/ into a new directory (python + requirements.txt).
+- conversion/run.sh: re-runs the conversion from the downloaded source release into a new directory (python + requirements.txt).
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
+- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - summary.json: conversion summary written by the converter.
 - Left out by the privacy screen (2 files): code/review/conv_subject_map.tsv (forbidden_token); code/conversion/inputs/census_measure.json (forbidden_token)
+- This copy has no sourcedata/ folder. conversion/run.sh takes the folder of the release downloaded from the source as its first argument.
+- Contact addresses and absolute storage paths in these files were replaced by placeholders; the logic is unchanged. Reports in review/ and paper_match/ describe the commit they name, not the current version.
+- conversion/run.sh cannot run as it is: it also needs conversion/inputs/census_measure.json, which was left out because it lists the source file codes.

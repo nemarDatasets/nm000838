@@ -94,7 +94,7 @@
  "size_gb": "0.02",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 32 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/y7c53h45jw",
+ "local_path": "/path/to/project/fnirs500-20261103/data/mendeley/y7c53h45jw",
  "mirrors": "mendeley:kgrgzn32g9 (content copy, 18/24 recordings)",
  "flags": "none",
  "notes": "none",

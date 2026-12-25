@@ -1,11 +1,11 @@
 {
   "facts": {
     "device": {
-      "value": "Artinis (OxySoft) - Brite 24 per candidate paper; NOT Hitachi, NOT NIRS-KIT",
+      "value": "Artinis, exported with OxySoft (inferred from the file structure; model not stated)",
       "confidence": "software-convention",
       "source": "https://github.com/huppertt/nirs-toolbox/blob/master/external/oxysoft2matlab_v1.81/oxysoft2matlab.m lines 1131-1213 (target \"nirs-spm\")",
       "quote": "nirs_data.oxyData = oxyvals(:, idx); nirs_data.dxyData = ...; nch; fs; wavelength; distance; DPF; DPF_correction; label; optodeposition; optodelabel ... save([savename '_converted_data.mat'], 'nirs_data', saveopt);",
-      "note": "Each file sub<XX>_A-C_converted_data.mat holds struct nirs_data with exactly these 11 fields in this order; labels Rx<r>-Tx<t> (Tx1-10, Rx1-8) = Artinis naming. Candidate paper Qi et al. 2023 Front Hum Neurosci PMC10634523 (\"Brite 24, Artinis ... 10 transmitting probes ... 8 receiving probes ... 3 cm\"); link only possible (paper n=24 participants, 2-4 min segments; release 32 files x 240 s)."
+      "note": "Each source file holds struct nirs_data with the 11 fields written by oxysoft2matlab, in the same order; labels Rx<r>-Tx<t> (Tx1-10, Rx1-8) follow Artinis naming. The release does not name the device."
     },
     "wavelengths": {
       "value": [
@@ -37,7 +37,7 @@
       },
       "confidence": "stated",
       "source": "nirs_data.distance / nirs_data.DPF",
-      "quote": "distance 3 (x24, unit as stored = cm per oxysoft2matlab/paper \"3 cm\"); DPF [6 6 6 6]; DPF_correction none"
+      "quote": "distance 3 (x24, unit as stored = cm per oxysoft2matlab); DPF [6 6 6 6]; DPF_correction none"
     },
     "layout": {
       "value": "24 channels, label Rx<r>-Tx<t> per channel (10 Tx, 8 Rx)",

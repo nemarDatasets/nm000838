@@ -1,7 +1,7 @@
 {
  "id": "mendeley_y7c53h45jw",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_y7c53h45jw/bids",
+ "tree": "/path/to/project/fnirs-bids-20261104/work/mendeley_y7c53h45jw/bids",
  "n_recordings": 32,
  "n_read": 32,
  "read_errors": [],
