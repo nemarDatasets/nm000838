@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal hemodynamics from 32 long-term Tai Chi practitioners during resting and Tai Chi standing meditation states. The release provides oxygenated and deoxygenated haemoglobin concentration changes sampled at 10 Hz across 24 channels. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Recordings were acquired with an Artinis Brite 24 fNIRS system (10 transmitters, 8 receivers, 3 cm source-detector distance, wavelengths 757.5 and 852 nm) at 10 Hz. Each file covers about 240 s. HbO and HbR concentration changes were converted unchanged from NIRS-KIT-style MATLAB structs to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal hemodynamics from 32 long-term Tai Chi practitioners, collected in resting and Tai Chi meditation states. The release provides oxygenated and deoxygenated haemoglobin concentration changes sampled at 10 Hz across 24 channels, converted to BIDS-NIRS (SNIRF) from the original Mendeley Data deposit. Which state (rest or Tai Chi meditation) each file covers is not documented in the release.",
+  "methods_description": "Data were recorded with an Artinis fNIRS system (24 channels, 10 transmitters and 8 receivers, 30 mm source-detector distance, wavelengths 757.5 and 852 nm, 10 Hz sampling). Hemoglobin concentration changes (HbO/HbR) from NIRS-KIT-style MATLAB structs were converted unchanged to SNIRF 1.1 files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,7 +17,9 @@
       "term": "Tai Chi"
     },
     {
-      "term": "meditation"
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     },
     {
       "term": "prefrontal cortex"
@@ -62,11 +64,10 @@
     "nirs"
   ],
   "sizes": [
-    "67.18 MB (67 files)"
+    "65.92 MB (65 files)"
   ],
   "formats": [
     ".json",
-    ".mat",
     ".md",
     ".py",
     ".sh",
@@ -75,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0cc38f61f81e17d4d1efe9c6330e97162c0b368a7effdeb28de04311bddd8e56"
+  "source_hash": "7a8dc23b3d21a35d378cd0ca38ac79c358936a2ea0ab420234ae639c9a81f4e4"
 }
