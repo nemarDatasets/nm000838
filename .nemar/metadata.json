@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each participant has one 240 s recording at 10 Hz with 24 HbO and 24 HbR channels. The released values are haemoglobin concentration changes, and the source does not specify the task state or how the values were computed.",
-  "methods_description": "fNIRS recorded at 10 Hz with wavelengths of 757.5 and 852 nm, 10 sources and 8 detectors forming 24 source-detector pairs, and a differential path-length factor of 6. The device is inferred to be an Artinis system exported with OxySoft. Released HbO and HbR values were converted unchanged to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each recording holds 24 HbO and 24 HbR channels sampled at 10 Hz for 240 s. The source describes resting and tai chi meditation states, but does not specify which state each file contains.",
+  "methods_description": "fNIRS recorded at 10 Hz with wavelengths of 757.5 and 852 nm, a differential path-length factor of 6 and 24 source-detector pairs (10 sources, 8 detectors). The device is probably an Artinis system exported with OxySoft. The release provides HbO and HbR concentration changes, and the conversion left the values unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,9 +17,7 @@
       "term": "tai chi"
     },
     {
-      "term": "Meditation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+      "term": "meditation"
     },
     {
       "term": "hemodynamics"
@@ -28,7 +26,7 @@
       "term": "oxygenated hemoglobin"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -77,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fa079bb823ccdbdcce2c004a7fe265ebd773669a2d10f738fba1a59a1f321d70"
+  "source_hash": "83e0f2f088a307ec9c61d558b1d7dd8ba521eb2eab136a562690c6f6828dd87d"
 }
