@@ -69,3 +69,7 @@ The device and the unit are inferences; the release states neither.
 - `sub-<label>/nirs/`: recording (`_nirs.snirf`), sidecar (`_nirs.json`), channels, optodes and coordinate system.
 - `derivatives/neuralreport/`: automated signal-quality report (`report.html`, `summary.json`).
 - `code/`: conversion code, quality checks (`code/qc/`) and a processing example (`code/processing/`).
+
+## Ethics
+
+Approved by the Ethics Committee of Dalian University of Technology (approval number: 2020-006), confirmed in writing by the corresponding author and forwarded to NEMAR Support.
