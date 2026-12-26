@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each 240 s recording at 10 Hz contains 24 oxygenated and 24 deoxygenated haemoglobin concentration-change channels. The source describes resting and tai chi meditation states, but the state for each file is not specified.",
-  "methods_description": "fNIRS data were recorded at 10 Hz with wavelengths of 757.5 and 852 nm, using 10 sources and 8 detectors forming 24 source-detector pairs. The device is inferred to be an Artinis system exported with OxySoft. Released HbO/HbR values were converted unchanged to SNIRF/BIDS-NIRS.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each recording contains 24 HbO and 24 HbR channels sampled at 10 Hz for 240 s. The release relates to resting and tai chi meditation states, but the specific condition of each file is not documented.",
+  "methods_description": "fNIRS data were recorded at 10 Hz (wavelengths 757.5 and 852 nm; differential path-length factor 6) with 10 sources and 8 detectors forming 24 source-detector pairs. The device is inferred to be an Artinis system exported with OxySoft. The released HbO/HbR concentration changes were converted unchanged to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,19 +14,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "tai chi"
     },
     {
       "term": "meditation"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "resting state"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -75,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "886cbc2d3430158298c761dfde40cf83937c2319e2ab3786c9d4fd90da0f143b"
+  "source_hash": "2696160637d5e738a0cc2896555be505355f015a3055e4f86057436a9025595a"
 }
