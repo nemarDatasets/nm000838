@@ -33,10 +33,6 @@ The source files hold no stimulus or state markers, so there are no events.tsv f
 
 `participants.tsv` has only `participant_id`. The release gives no age, sex or other information per participant.
 
-## Ethics
-
-The source record gives no information about ethical review or consent, and it names no associated article. For that reason `EthicsApprovals` is left out of `dataset_description.json`.
-
 ## Recording details
 
 | Item | Value | Basis |
