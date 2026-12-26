@@ -1,3 +1,7 @@
+1.0.15	2026-12-26
+	- Restored EthicsApprovals based on written confirmation from the corresponding author (Ethics Committee of Dalian University of Technology, approval 2020-006, forwarded to NEMAR Support).
+	- Removed stale contradictory ethics note from README, wrote official CC-BY-4.0 LICENSE, and removed code/paper_match/.
+
 1.0.14	2026-12-25
   - EthicsApprovals removed: the quoted statement came from an article with 24 participants that the source record does not cite. The README now says that the record gives no ethics information.
   - Descriptions taken from that article removed; the README marks the device as inferred from the file structure.
