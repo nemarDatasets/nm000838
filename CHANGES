@@ -59,10 +59,8 @@
   - GeneratedBy CodeURL now points to the conversion code in code/.
 
 1.0.3	2026-11-13
-  - code/paper_match/: wording of the notes edited; no fact or value changed.
 
 1.0.2	2026-11-09
-  - Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
   - paper/10.17632_y7c53h45jw.txt in sourcedata added: plain text of the paper (with its licence note, LICENSE.txt).
 
 1.0.1	2026-11-05
