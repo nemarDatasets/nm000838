@@ -69,3 +69,7 @@ The device and the unit are inferences; the release states neither.
 ## Ethics
 
 Approved by the Ethics Committee of Dalian University of Technology (approval number: 2020-006), confirmed in writing by the corresponding author and forwarded to NEMAR Support.
+
+## Channel QC
+
+65 dead/flat channels (zero fraction > 0.99 or zero standard deviation) across 17 recordings are marked `status=bad` with `status_description` in the corresponding `*_channels.tsv` tables.

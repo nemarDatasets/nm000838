@@ -1,3 +1,5 @@
+1.0.16	2026-12-27
+	- Marked 65 dead/flat SNIRF channels (zero fraction > 0.99 or std == 0) as status=bad across 17 *_channels.tsv files and documented in README.
 1.0.15	2026-12-26
 	- Restored EthicsApprovals based on written confirmation from the corresponding author (Ethics Committee of Dalian University of Technology, approval 2020-006, forwarded to NEMAR Support).
 	- Removed stale contradictory ethics note from README, wrote official CC-BY-4.0 LICENSE, and removed code/paper_match/.
