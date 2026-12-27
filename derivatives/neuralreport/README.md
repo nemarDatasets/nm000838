@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `tai chi meditation data_Qi
 - **Total Recording Duration**: 2.1333 hours
 - **Sampling Frequencies (Hz)**: 10.0
 - **Channel Counts**: {'min': 48, 'max': 48, 'median': 48.0, 'unique': [48]}
-- **Bad Channel Fraction**: 0.0638
+- **Bad Channel Fraction**: 0.0677
