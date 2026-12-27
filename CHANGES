@@ -1,3 +1,5 @@
+1.0.20	2026-12-27
+	- Aligned both 184-channel passages in README (65 dead/flat + 119 partial-flat/saturated = 184 of 1536 channels, 12.0%).
 1.0.19	2026-12-27
 	- Updated README Data quality percentage from "About 9 %" to exact 12.0 % (184 of 1536 channels marked status=bad: 65 dead/flat + 119 partial-flat/saturated).
 1.0.18	2026-12-27
