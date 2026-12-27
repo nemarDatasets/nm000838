@@ -1,4 +1,4 @@
-# tai chi meditation data_Qi
+# tai chi meditation data_Qi (fNIRS)
 
 Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (BIDS 1.10, SNIRF) from a public Mendeley Data release. Please cite the original release.
 
@@ -72,4 +72,4 @@ Approved by the Ethics Committee of Dalian University of Technology (approval nu
 
 ## Channel QC
 
-65 dead/flat channels (zero fraction > 0.99 or zero standard deviation) across 17 recordings are marked `status=bad` with `status_description` in the corresponding `*_channels.tsv` tables.
+184 channels across `*_channels.tsv` (65 dead/flat channels across 17 recordings with zero fraction > 0.99 or zero standard deviation, plus 119 partial-flat/saturated ceiling channels across 25 recordings) are marked `status=bad` with `status_description`.
