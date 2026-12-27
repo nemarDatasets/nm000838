@@ -13,8 +13,8 @@ S3_D2 hbo	NIRSCWHBO	S3	D2	n/a	uM	good
 S3_D2 hbr	NIRSCWHBR	S3	D2	n/a	uM	good	
 S3_D3 hbo	NIRSCWHBO	S3	D3	n/a	uM	good	
 S3_D3 hbr	NIRSCWHBR	S3	D3	n/a	uM	good	
-S3_D4 hbo	NIRSCWHBO	S3	D4	n/a	uM	good	
-S3_D4 hbr	NIRSCWHBR	S3	D4	n/a	uM	good	
+S3_D4 hbo	NIRSCWHBO	S3	D4	n/a	uM	bad	saturated_ceiling_channel
+S3_D4 hbr	NIRSCWHBR	S3	D4	n/a	uM	bad	saturated_ceiling_channel
 S4_D2 hbo	NIRSCWHBO	S4	D2	n/a	uM	good	
 S4_D2 hbr	NIRSCWHBR	S4	D2	n/a	uM	good	
 S4_D4 hbo	NIRSCWHBO	S4	D4	n/a	uM	good	
@@ -37,7 +37,7 @@ S8_D6 hbo	NIRSCWHBO	S8	D6	n/a	uM	good
 S8_D6 hbr	NIRSCWHBR	S8	D6	n/a	uM	good	
 S8_D7 hbo	NIRSCWHBO	S8	D7	n/a	uM	good	
 S8_D7 hbr	NIRSCWHBR	S8	D7	n/a	uM	good	
-S8_D8 hbo	NIRSCWHBO	S8	D8	n/a	uM	good	
+S8_D8 hbo	NIRSCWHBO	S8	D8	n/a	uM	bad	saturated_ceiling_channel
 S8_D8 hbr	NIRSCWHBR	S8	D8	n/a	uM	bad	flat_or_zero_channel
 S9_D6 hbo	NIRSCWHBO	S9	D6	n/a	uM	good	
 S9_D6 hbr	NIRSCWHBR	S9	D6	n/a	uM	good	
@@ -45,5 +45,5 @@ S9_D8 hbo	NIRSCWHBO	S9	D8	n/a	uM	good
 S9_D8 hbr	NIRSCWHBR	S9	D8	n/a	uM	good	
 S10_D7 hbo	NIRSCWHBO	S10	D7	n/a	uM	good	
 S10_D7 hbr	NIRSCWHBR	S10	D7	n/a	uM	good	
-S10_D8 hbo	NIRSCWHBO	S10	D8	n/a	uM	good	
-S10_D8 hbr	NIRSCWHBR	S10	D8	n/a	uM	good	
+S10_D8 hbo	NIRSCWHBO	S10	D8	n/a	uM	bad	saturated_ceiling_channel
+S10_D8 hbr	NIRSCWHBR	S10	D8	n/a	uM	bad	saturated_ceiling_channel

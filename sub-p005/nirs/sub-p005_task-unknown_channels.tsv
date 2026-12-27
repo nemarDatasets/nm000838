@@ -7,8 +7,8 @@ S2_D1 hbo	NIRSCWHBO	S2	D1	n/a	uM	good
 S2_D1 hbr	NIRSCWHBR	S2	D1	n/a	uM	good	
 S2_D3 hbo	NIRSCWHBO	S2	D3	n/a	uM	good	
 S2_D3 hbr	NIRSCWHBR	S2	D3	n/a	uM	good	
-S3_D1 hbo	NIRSCWHBO	S3	D1	n/a	uM	good	
-S3_D1 hbr	NIRSCWHBR	S3	D1	n/a	uM	good	
+S3_D1 hbo	NIRSCWHBO	S3	D1	n/a	uM	bad	saturated_ceiling_channel
+S3_D1 hbr	NIRSCWHBR	S3	D1	n/a	uM	bad	saturated_ceiling_channel
 S3_D2 hbo	NIRSCWHBO	S3	D2	n/a	uM	good	
 S3_D2 hbr	NIRSCWHBR	S3	D2	n/a	uM	good	
 S3_D3 hbo	NIRSCWHBO	S3	D3	n/a	uM	good	

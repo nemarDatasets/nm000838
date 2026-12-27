@@ -31,8 +31,8 @@ S7_D5 hbo	NIRSCWHBO	S7	D5	n/a	uM	bad	flat_or_zero_channel
 S7_D5 hbr	NIRSCWHBR	S7	D5	n/a	uM	bad	flat_or_zero_channel
 S7_D7 hbo	NIRSCWHBO	S7	D7	n/a	uM	good	
 S7_D7 hbr	NIRSCWHBR	S7	D7	n/a	uM	good	
-S8_D5 hbo	NIRSCWHBO	S8	D5	n/a	uM	good	
-S8_D5 hbr	NIRSCWHBR	S8	D5	n/a	uM	good	
+S8_D5 hbo	NIRSCWHBO	S8	D5	n/a	uM	bad	partial_flat_channel
+S8_D5 hbr	NIRSCWHBR	S8	D5	n/a	uM	bad	partial_flat_channel
 S8_D6 hbo	NIRSCWHBO	S8	D6	n/a	uM	good	
 S8_D6 hbr	NIRSCWHBR	S8	D6	n/a	uM	good	
 S8_D7 hbo	NIRSCWHBO	S8	D7	n/a	uM	good	
