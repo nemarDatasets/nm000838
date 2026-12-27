@@ -56,7 +56,7 @@ The device and the unit are inferences; the release states neither.
 
 ## Data quality
 
-- 12.0 % (184 of 1536 channels) (all recordings together) are flat for more than half of the recording. They are kept as released and are flagged as `status=bad` with `status_description` in the corresponding `*_channels.tsv` files (184 channels total; see Channel QC below).
+- 184 of the 1,536 channels (12.0 %) are marked `bad` in the `*_channels.tsv` files, with the reason in `status_description`. In 140 of them, more than half of the samples repeat the sample before, so they are flat for most of the recording. In the other 44 (`partial_flat_channel`), 11 to 49 % of the samples do; in the channels marked `good` it is at most 10 %. All channels are kept as released (see Channel QC below).
 - Values carry a constant offset per channel that is not physiological. Remove the channel mean before comparing channels.
 - Three recordings are outliers in the quality check (`code/qc/recordings.tsv`).
 
