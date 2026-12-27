@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each recording holds 24 HbO and 24 HbR channels sampled at 10 Hz for 240 s, collected during resting and tai chi meditation states. The data are derivative: haemoglobin concentration changes are released unchanged, and the processing used to compute them is not described.",
-  "methods_description": "fNIRS recorded at 10 Hz with wavelengths of 757.5 and 852 nm, 10 sources and 8 detectors forming 24 source-detector pairs, and a differential path-length factor of 6. The device appears to be an Artinis system exported with OxySoft. Values were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each 240 s recording at 10 Hz contains 24 oxygenated and 24 deoxygenated haemoglobin concentration-change channels. The source describes hemodynamic parameters of resting and tai chi meditation states, but does not state which state each file holds.",
+  "methods_description": "fNIRS data were recorded at 10 Hz with wavelengths of 757.5 and 852 nm, using 10 sources and 8 detectors forming 24 source-detector pairs. The device is likely an Artinis system exported with OxySoft. The released HbO and HbR values were converted to SNIRF unchanged, without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,7 +14,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "tai chi"
+      "term": "Tai Ji",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D026302"
     },
     {
       "term": "meditation"
@@ -23,10 +25,10 @@
       "term": "hemoglobin"
     },
     {
-      "term": "resting state"
+      "term": "hemodynamics"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -75,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "726c9b754995e4160aa13bd7bc43e56ef75cfabcc926ff574e99ef070554518e"
+  "source_hash": "49c22157f333203f45c5d9706af1e8c6f8543de7db9225e9bc1c30dd6669b631"
 }
