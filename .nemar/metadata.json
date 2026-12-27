@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "tai chi meditation data_Qi (fNIRS)",
+  "title": "tai chi meditation data_Qi (fNIRS subset)",
   "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each recording holds 24 HbO and 24 HbR channels sampled at 10 Hz for 240 s, collected during resting and tai chi meditation states. The data are derivative: haemoglobin concentration changes are released unchanged, and the processing used to compute them is not described.",
   "methods_description": "fNIRS recorded at 10 Hz with wavelengths of 757.5 and 852 nm, 10 sources and 8 detectors forming 24 source-detector pairs, and a differential path-length factor of 6. The device appears to be an Artinis system exported with OxySoft. Values were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
