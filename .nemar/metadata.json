@@ -14,7 +14,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "tai chi"
+      "term": "Tai Ji",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D026302"
     },
     {
       "term": "meditation"
@@ -23,10 +25,10 @@
       "term": "hemoglobin"
     },
     {
-      "term": "resting state"
+      "term": "hemodynamics"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -75,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "726c9b754995e4160aa13bd7bc43e56ef75cfabcc926ff574e99ef070554518e"
+  "source_hash": "49c22157f333203f45c5d9706af1e8c6f8543de7db9225e9bc1c30dd6669b631"
 }
