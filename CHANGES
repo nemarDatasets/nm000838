@@ -1,3 +1,5 @@
+1.0.18	2026-12-27
+	- Replaced leftover sentence in README Data quality section so it agrees with Channel QC (184 channels marked status=bad in *_channels.tsv).
 1.0.17	2026-12-27
 	- Updated dataset title to "tai chi meditation data_Qi (fNIRS subset)" across dataset_description.json, .nemar/metadata.json, and README H1.
 	- Updated README data quality text and CHANGES to reflect all 184 marked bad channels (65 dead/flat across 17 recordings + 119 partial-flat/saturated across 25 recordings) and regenerated regular-Git derivatives/neuralreport/ (qc_passed=True, 32 recordings).
