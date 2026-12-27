@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi (fNIRS subset)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each recording contains 24 HbO and 24 HbR channels sampled at 10 Hz for 240 s. The source describes resting and tai chi meditation states, but does not specify which state each file holds.",
-  "methods_description": "fNIRS data were recorded with what appears to be an Artinis device exported via OxySoft, at 10 Hz and wavelengths of 757.5 and 852 nm, using 10 sources and 8 detectors forming 24 source-detector pairs. The released HbO and HbR concentration changes were converted unchanged to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, collected during resting and tai chi meditation states. The release contains HbO and HbR concentration changes (24 channels each, 10 Hz, 240 s per recording) converted to BIDS-NIRS (SNIRF) from a public Mendeley Data deposit. Values are unchanged from the source, and channels with flat or saturated signals are flagged as bad.",
+  "methods_description": "fNIRS recorded at 10 Hz with wavelengths of 757.5 and 852 nm, using 10 sources and 8 detectors forming 24 source-detector pairs. The device is probably Artinis, exported with OxySoft. HbO and HbR concentration changes were stored as released, without filtering, resampling or rescaling. A differential path-length factor of 6 is given in the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,16 +17,18 @@
       "term": "tai chi"
     },
     {
-      "term": "meditation"
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     },
     {
-      "term": "hemodynamics"
+      "term": "hemoglobin"
     },
     {
-      "term": "oxygenated hemoglobin"
+      "term": "resting state"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -75,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "132d22fcdb85afa464218364eb44d988a47ff06b01b379bde9319edd3eb4c630"
+  "source_hash": "e310b912e64afe0be8f4f54034a50e215b4dd75a51556b18d2227fd1e75ef20c"
 }
