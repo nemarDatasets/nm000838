@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi (fNIRS subset)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, collected during resting and tai chi meditation states. The release contains HbO and HbR concentration changes (24 channels each, 10 Hz, 240 s per recording) converted to BIDS-NIRS (SNIRF) from a public Mendeley Data deposit. Values are unchanged from the source, and channels with flat or saturated signals are flagged as bad.",
-  "methods_description": "fNIRS recorded at 10 Hz with wavelengths of 757.5 and 852 nm, using 10 sources and 8 detectors forming 24 source-detector pairs. The device is probably Artinis, exported with OxySoft. HbO and HbR concentration changes were stored as released, without filtering, resampling or rescaling. A differential path-length factor of 6 is given in the source files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, collected during resting and tai chi meditation states. The dataset was converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release and contains oxygenated and deoxygenated haemoglobin concentration changes across 48 channels (24 HbO, 24 HbR) sampled at 10 Hz for 240 s per participant. Released values are unchanged, and the task condition of each recording is not specified by the source.",
+  "methods_description": "fNIRS recordings were acquired at 10 Hz with wavelengths of 757.5 and 852 nm, 10 sources and 8 detectors forming 24 source-detector pairs, and a differential path-length factor of 6. The device is probably an Artinis system exported with OxySoft. The release provides HbO and HbR concentration changes, and no optode positions or measured light intensities.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,18 +17,26 @@
       "term": "tai chi"
     },
     {
-      "term": "Meditation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+      "term": "meditation"
     },
     {
       "term": "hemoglobin"
     },
     {
-      "term": "resting state"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+    },
+    {
+      "term": "Tai Ji",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D026302"
     }
   ],
   "related_identifiers": [
@@ -77,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e310b912e64afe0be8f4f54034a50e215b4dd75a51556b18d2227fd1e75ef20c"
+  "source_hash": "18c1cda5363a789745b8545ce1f976d54987b00f0928b7a620d9f7e9eb0883a5"
 }
