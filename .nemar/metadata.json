@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tai chi meditation data_Qi",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. The recordings contain oxygenated and deoxygenated haemoglobin concentration changes across 48 channels (24 source-detector pairs) sampled at 10 Hz for 240 s per participant. They relate to resting and tai chi meditation states, but the source does not specify the condition of each file.",
-  "methods_description": "fNIRS data were acquired with what appears to be an Artinis system exported via OxySoft, with wavelengths of 757.5 and 852 nm, 10 sources, 8 detectors, 24 source-detector pairs, a sampling rate of 10 Hz and a differential path-length factor of 6. Released HbO/HbR values were converted unchanged to SNIRF, with channel-level quality flags added.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 long-term tai chi practitioners, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. Each participant has one 240 s recording at 10 Hz with 24 HbO and 24 HbR channels (24 source-detector pairs). The values are released haemoglobin concentration changes, not raw light intensities. The task or state in each file (resting versus tai chi meditation) is not specified by the source.",
+  "methods_description": "fNIRS was recorded at 757.5 and 852 nm with 10 sources and 8 detectors (24 source-detector pairs) at 10 Hz for 240 s per participant. The device is probably an Artinis system exported with OxySoft. HbO and HbR concentration changes are stored unchanged from the source. Channels with flat or saturated signals are marked bad in the channels files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,13 +17,15 @@
       "term": "tai chi"
     },
     {
-      "term": "meditation"
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemodynamics"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "oxygenated hemoglobin"
     },
     {
       "term": "BIDS-NIRS"
@@ -75,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b95dfa5ef5fe6647916b81bed81ae029263205e364507a6f80a043e8753e21d0"
+  "source_hash": "23706fbe40acac4aeff9fd9b7dce10f4a8b82b932c5267c57d5cf0856ed858b6"
 }
