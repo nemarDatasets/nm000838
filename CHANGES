@@ -1,4 +1,5 @@
 1.0.20	2026-12-27
+	- Name and README title restored to the source title "tai chi meditation data_Qi": all 32 files of the source release were converted, so this is not a subset.
 	- README: corrected the description of the 184 bad channels; 140 are flat for more than half of the recording, the other 44 for a smaller part.
 	- Aligned both 184-channel passages in README (65 dead/flat + 119 partial-flat/saturated = 184 of 1536 channels, 12.0%).
 1.0.19	2026-12-27
